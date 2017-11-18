@@ -27,5 +27,5 @@ export default connect(null, dispatchToProps)(SignInForm);
 
 __NOTE__ if the `dispatch(signIn(...))` call will return a `Promise` the
 `<Form` component will automatically disable itself for the duration of the
-server-side request. Please refer to the [Communicating With Backends](./requests)
+server-side request. Please refer to the [Communicating With Backends](./Handling-Backend-Requests)
 documentation page for more details
