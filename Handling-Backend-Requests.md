@@ -122,3 +122,6 @@ the payload in the form the same way as a local validation would:
 Given the repeating nature of this use case it's advised to build the server
 side validation errors handling into the same communication code that one
 uses for handling authentication and such.
+
+For more information on the topic, please refer to the 
+[Validation & Errors Handling](Validation-&-Errors-Handling) page
