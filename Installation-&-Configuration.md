@@ -1,5 +1,3 @@
-# Installation & Configuration
-
 A+ forms designed to have a minimal footprint when it comes to installation
 and configuration requirements; hence the installation process is straight
 forward:
