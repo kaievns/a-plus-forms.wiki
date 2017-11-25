@@ -46,7 +46,8 @@ const MyFieldLayout = ({ input, error, label }) => (
 ```
 
 All errors automatically end up where and when they need to be, and engineer's
-job in this case is to simply render it next to an input field.
+job in this case is to simply render it next to an input field. For more information
+about layouts, please refer to the [Layouts & Styling](./Layouts-&-Styling) documentation.
 
 ## More Serious Validators
 
