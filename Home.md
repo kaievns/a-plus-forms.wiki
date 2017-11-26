@@ -8,3 +8,4 @@ Please refer to the following pages to get docs for specific areas
 * [Communicating With Backends](./Handling-Backend-Requests)
 * [Validation & Errors Handling](./Validation-&-Errors-Handling)
 * [Custom Inputs Guide](./Custom-Inputs-Guide)
+* [Testing Best Practices](./Testing-Best-Practices)
