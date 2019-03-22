@@ -21,24 +21,31 @@ A+ Forms includes most of the standard HTML input types.
 
 ## Form API
 
-UNDER CONSTRUCTION
+| Prop | Type | Description |
+|---|---|---|
+| defaultValue | any | The initial values for the form. These will flow down to the underlying inputs according to their `name` properties. |
+| onChange | Function | Every time the form state changes (when any connected input is updated), this function will be called with the updated values. Useful in debugging (see "Debugging" below). |
+| onError | Function | When a form submit is triggered, but the form submission errors (refer schema function below), this function will be called with the form errors. |
+| onSubmit | Function | When a form submit is triggered, if the form **does not** error (refer schema function below), this function will be called with the forms current values. |
+| schema | Function | A validation function for the form state. Prevents `onSubmit` being triggered if invalid. See [Validation & Errors Handling](Validation-&-Errors-Handling). |
+
 
 ## Component API
 
-Props passed to A+ Forms inputs are distributed between the underlying layout and input components, the `Applied to` column identifies where each prop goes for use when creating custom [layout](Layouts-&-Styling) or [input](Custom-Inputs-Guide) components.
+Props passed to A+ Forms inputs are distributed between the underlying layout and input components, the `Applied to` column identifies where each prop goes for when you are creating custom [layout](Layouts-&-Styling) or [input](Custom-Inputs-Guide) components.
 
 | Prop | Type | Applied to | Description |
 |---|---|---|---|
-| className | `string` |  layout | a className to apply to your layout. Using the default A+ forms layout, this is applied to the top level wraping div. |
-| defaultValue | `any` | input | sets the initial value for the input (only for **uncontrolled** inputs). |
-| disabled | `boolean` | input | UNDER CONSTRUCTION |
-| id | `string` | input | an id to apply to the `<input>` component.
-| label | `string` | layout | the text to render inside the `<label>`. |
-| layout | `Component | null | false` | field | a custom A+ forms layout to apply only to this specific input. |
-| name | `string` | input | the key that will be used for this inputs value in the form submit (only for **uncontrolled** inputs). |
-| onChange | `Function` | input | a function that recieves the inputs value everytime the input is changed (only for **controlled** inputs). |
-| placeholder | `string` | input | UNDER CONSTRUCTION |
-| value | `any` | input | the value to render inside the input (only for **controlled** inputs). |
+| className | `string` |  layout | Often used with CSS to style elements with common properties. Using the default A+ forms layout, this is applied to the top level wrapping div. |
+| defaultValue | `any` | input | The input's initial value (only for **uncontrolled** inputs). |
+| disabled | `boolean` | input | A Boolean attribute which is present if the input should be disabled. |
+| id | `string` | input | A unique identifier for the input.
+| label | `string` | layout | Specifies a user-readable title of the text track. |
+| layout | `Component | null | false` | field | A custom A+ forms layout to apply only to this specific input. Overrides any global layouts defined. |
+| name | `string` | input | The input's name, to identify the input in the data submitted with the form's data (only for **uncontrolled** inputs). |
+| onChange | `Function` | input | The onChange function for the input (only for **controlled** inputs). |
+| placeholder | `string` | input | An attribute that lets you specify a text that appears within the <input> element's content area itself when empty. |
+| value | `any` | input | The input's current value (only for **controlled** inputs). |
 
 ## Setting up a form (Uncontrolled Components)
 
