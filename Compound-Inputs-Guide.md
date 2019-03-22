@@ -58,7 +58,7 @@ When one submits the form the following data structure should appear
 
 Now, some explanations. `A+ forms` essentially are trying to mimic the standard HTML
 inputs and forms components. The difference is that in `A+ forms` everything treated
-as an input field. A `Form` assentially one large input field. Which means that components
+as an input field. A `Form` essentially one large input field. Which means that components
 will automatically try to mount onto the parent input field, and then sync their changes
 with the parent field state.
 
