@@ -1,5 +1,3 @@
-# Basic Usage
-
 ## What's included?
 
 A+ Forms includes most of the standard HTML input types.
