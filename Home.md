@@ -2,6 +2,7 @@
 
 Please refer to the following pages to get docs for specific areas
 
+* [Basic Usage](./Basic-Usage)
 * [Installation & Configuration](./Installation-&-Configuration)
 * [Layouts & Styling](./Layouts-&-Styling)
 * [React & Redux Wiring](./React-&-Redux-Wiring)

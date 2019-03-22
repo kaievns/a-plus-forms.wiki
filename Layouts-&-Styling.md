@@ -23,9 +23,9 @@ represented by a stateless component. A+ forms comes with a very basic one by de
 so you might want to declare something more useful for your own application:
 
 ```js
-const MyLayout = ({ label, error, input }) => (
-  <div className="my-field">
-    <label>{label}</label>
+const MyLayout = ({ className, label, error, input }) => (
+  <div className={className}>
+    <label className="label-block">{label}</label>
     <div className="input-block">{input}</div>
     {error ? <small className="error">{error}</small> : null}
   </div>
