@@ -109,7 +109,7 @@ context.
 ## Server Side Validation
 
 We all know that the front-end validation is only a part of the whole story. The
-server side validation is just as much important. Luckily for us `A+ forms` allow
+server side validation is just as important. Luckily for us `A+ forms` allow
 for a seemingness integration of the server side validation with the frontend
 forms.
 
